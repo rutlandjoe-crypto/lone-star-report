@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-28T10:26:01.012Z",
+  "checked_at": "2026-11-28T18:56:56.595Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 21,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -132,9 +132,8 @@
       "source": "On3 - Texas Longhorns",
       "region": "Austin / Central Texas",
       "mode": "discovery",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 34
+      "status": "failed",
+      "error": "no straight-news items accepted"
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -142,39 +141,39 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 91
+      "firewall_rejected": 90
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
       "region": "West Texas / Lubbock",
       "mode": "discovery",
       "status": "working",
-      "accepted": 2,
-      "firewall_rejected": 98
+      "accepted": 1,
+      "firewall_rejected": 99
     },
     {
       "source": "On3 - TCU Horned Frogs",
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 4,
-      "firewall_rejected": 83
+      "accepted": 3,
+      "firewall_rejected": 65
     },
     {
       "source": "On3 - Baylor Bears",
       "region": "Central Texas / Waco",
       "mode": "discovery",
       "status": "working",
-      "accepted": 4,
-      "firewall_rejected": 96
+      "accepted": 3,
+      "firewall_rejected": 97
     },
     {
       "source": "On3 - SMU Mustangs",
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 2,
-      "firewall_rejected": 63
+      "accepted": 4,
+      "firewall_rejected": 66
     },
     {
       "source": "On3 - Houston Cougars",
@@ -201,9 +200,8 @@
       "source": "El Paso Inc.",
       "region": "El Paso / West Texas",
       "mode": "discovery",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 11
+      "status": "failed",
+      "error": "no straight-news items accepted"
     },
     {
       "source": "Texas Comptroller",
@@ -302,7 +300,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Latest Recruiting Buzz on Top Texas Flip Candidate 5-Star Marcus Fakatou",
+      "title": "Five quick thoughts: Texas defeats Texas A&M yet again",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "'Our fight is real': Steve Sarkisian reaches third conference championship game in four years",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas Clinches SEC Championship Game Berth With Win Over Texas A&M",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Isaiah Johnson Rally Texas Longhorns Past St. Mary's in Rady Children's Invitational Championship Game",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -317,22 +330,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Which Longhorns actually deserve national awards?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas Roundtable: Lone Star Showdown Preview, Prediction and Picks!",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas vs Texas A&M preview: The Aggies' underdog blueprint and Longhorn counters",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Back to Georgia? Texas DC Will Muschamp says he's made his 'last move' to Austin",
+      "title": "Grading every area of Texas football in 16-6 win over A&M Aggies | Report Card",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -342,17 +340,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Isaiah Johnson Rally Texas Longhorns Past St. Mary's in Rady Children's Invitational Championship Game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Wasn't pretty, doesn't matter: Texas beats A&M, is Atlanta-bound for SEC title game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas LB Rasheem Biles named Lott IMPACT Trophy finalist",
+      "title": "What Texas A&M coach Mike Elko said about 'not good enough' loss vs. Texas",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -367,17 +355,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "'Our fight is real': Steve Sarkisian reaches third conference championship game in four years",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Texas men's basketball puts undefeated record on line vs. St. Mary's in San Diego",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Five quick thoughts: Texas defeats Texas A&M yet again",
+      "title": "Could it really be this easy? Explaining Inside Texas' Lone Star Showdown score predictions",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -387,7 +370,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Could it really be this easy? Explaining Inside Texas' Lone Star Showdown score predictions",
+      "title": "Inside Texas Football: What I'm Hearing Before the Texas A&M Showdown",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -402,17 +385,42 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Bowl chaos looms as 14 teams fight for eligibility in the final week; updated projections",
+      "title": "Wasn't pretty, doesn't matter: Texas beats A&M, is Atlanta-bound for SEC title game",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas Football: What I'm Hearing Before the Texas A&M Showdown",
+      "title": "Latest Recruiting Buzz on Top Texas Flip Candidate 5-Star Marcus Fakatou",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Three Specific Matchups To Watch For Friday Night: Texas Longhorns vs. Texas A&M Aggies",
+      "title": "My A&M Re-Watch, AKA What NOT do Do Against Georgia",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "PFF grades, snap counts for every player from Texas defense in 16-6 win vs. A&M",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Georgia Bulldogs to face Texas Longhorns in 2026 SEC Championship Game",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "PFF grades, snap counts for every player from Texas offense in 16-6 win vs. A&M",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "How to Watch No. 3 Texas vs Texas A&M: TV schedule, Start times, and Storylines",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas men's basketball is talented, certainly–but not a finished product",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -422,7 +430,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "How to Watch No. 3 Texas vs Texas A&M: TV schedule, Start times, and Storylines",
+      "title": "5-star DL Marcus Fakatou is visiting UCLA but a few other schools are pushing for a flip as well",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Three Specific Matchups To Watch For Friday Night: Texas Longhorns vs. Texas A&M Aggies",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -437,12 +450,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas Clinches SEC Championship Game Berth With Win Over Texas A&M",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Five-star DL Marcus Fakatou is visiting UCLA but a few other schools are pushing for a flip as well",
+      "title": "Is Texas locked into a first-round bye in the College Football Playoff?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -452,12 +460,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "No. 3 Texas star EDGE Colin Simmons, Texas A&M final SEC Availability Report",
+      "title": "What Steve Sarkisian said following No. 3 Texas' 16-6 win over Texas A&M on Friday night",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "What Steve Sarkisian said following No. 3 Texas' 16-6 win over Texas A&M on Friday night",
+      "title": "No. 3 Texas star EDGE Colin Simmons, Texas A&M final SEC Availability Report",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -471,13 +479,23 @@
       "reason": "failed final Texas sports relevance check"
     },
     {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Marcel Reed, Brady Hart both expected to see time at quarterback vs. Texas",
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas' defense continues to perform at a national championship level",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Every scenario to determine whether Alabama, Tennessee or Texas will play in the SEC title game",
+      "title": "Five quick thoughts: Texas defeats Texas A&M yet again",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas Clinches SEC Championship Game Berth With Win Over Texas A&M",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Marcel Reed, Brady Hart both expected to see time at quarterback vs. Texas",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -487,32 +505,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Latest Recruiting Buzz on Top Texas Flip Candidate 5-Star Marcus Fakatou",
+      "title": "Every scenario to determine whether Alabama, Tennessee or Texas will play in the SEC title game",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas vs Texas A&M preview: The Aggies' underdog blueprint and Longhorn counters",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Which Longhorns actually deserve national awards?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Back to Georgia? Texas DC Will Muschamp says he's made his 'last move' to Austin",
+      "title": "Isaiah Johnson Rally Texas Longhorns Past St. Mary's in Rady Children's Invitational Championship Game",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Paul Finebaum on Michigan backing out of Trev Alberts as AD: 'It is a total clown show'",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Inside Texas Roundtable: Lone Star Showdown Preview, Prediction and Picks!",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -527,27 +530,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "5-star SF AJ Williams down to 4 schools",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "LSU closing in on a few flips as National Signing Day arrives",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "4-star edge Leslie Woodson decommits from Iowa State, ACC, Big Ten and SEC schools in mix",
+      "title": "Report: 'Headwinds are strong' to make change from Kyle Whittingham at Michigan",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "LSU flips linebacker Davon Smith away from Arizona: 'The culture here is just different'",
+      "title": "Ohio State aims to flip the nation's No. 5 2027 CB this weekend",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Legacy recruit Jace Montgomery commits to Iowa, choosing Hawkeyes over Oklahoma and Michigan",
+      "title": "OU mailbag: What is John Mateer's legacy at Oklahoma?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -557,7 +555,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Oklahoma State closing in on a flip as National Signing Day approaches",
+      "title": "Thoughts on Notre Dame re-emerging for five-star DL Marcus Fakatou",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Four-star QB Brady Quinn details where things stand with Notre Dame",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "LSU flips linebacker Davon Smith away from Arizona: 'The culture here is just different'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -572,17 +580,27 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Miami flips nation's No. 1 prospect David Jacobs from Ohio State in massive recruiting win",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Tennessee makes two additions to first SEC Availability Report for Vanderbilt game",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Why Liam Mitakaro is making the race for 2028's PG1 closer than you think",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Legacy recruit Jace Montgomery commits to Iowa, choosing Hawkeyes over Oklahoma and Michigan",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Josh Pate unveils latest JP Poll ahead of Week 13",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -593,11 +611,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "When Black Friday meant a funeral in Austin, not a nail in Texas A&M's coffin | The Last Word",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "The Condron Club pays off as Jon Sumrall seeks more wins — and resources",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -617,22 +630,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Getting To Know U: Miami Hurricanes Commit Jaylyn Jones Sets Freshman All-American Goal",
+      "title": "Kentucky vs. Wichita State: Preview, Odds & How to Watch",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Wasn't pretty, doesn't matter: Texas beats A&M, is Atlanta-bound for SEC title game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Recruits react to Baylor hiring Jeff Traylor away from UTSA",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Isaiah Johnson Rally Texas Longhorns Past St. Mary's in Rady Children's Invitational Championship Game",
+      "title": "What Texas A&M coach Mike Elko said about 'not good enough' loss vs. Texas",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -647,7 +650,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Josh Pate unveils latest JP Poll ahead of Week 13",
+      "title": "Three Picks to Click: Georgia looking to close with a splash",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -662,22 +665,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas LB Rasheem Biles named Lott IMPACT Trophy finalist",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Future Coogs and blue-chip recruits excited to play alongside Keisean Henderson at Houston",
+      "title": "Texas A&M vs. Texas score predictions, analysis from Aggie Yell staff",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Texas A&M HC Mike Elko, players talk significance of Texas rivalry: 'We’ve got to get onto the right side of the ledger with it'",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Carter Karels",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -692,17 +685,27 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M coach Mike Elko addresses offseason questions after Texas loss, two players announce return to Aggies",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Karels: Season from hell for Texas A&M is finally over. Now, a critical offseason begins for Mike Elko.",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "College Football Announcer Schedule: Broadcasters for top Week 13 games",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Inside Texas Black Friday Sale: Get 75% off an IT subscription this weekend ONLY",
+      "title": "Self-inflicted mistakes cost Texas A&M in loss to Texas, Aggies end season on six-game SEC losing streak",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Five quick thoughts: Texas defeats Texas A&M yet again",
+      "title": "Inside Texas Black Friday Sale: Get 75% off an IT subscription this weekend ONLY",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -717,6 +720,11 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Wasn't pretty, doesn't matter: Texas beats A&M, is Atlanta-bound for SEC title game",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "College Football Playoff: The 17 teams that still have a chance to make the field",
       "reason": "failed final Texas sports relevance check"
     },
@@ -727,22 +735,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Elite safety JayQuan Snell narrows focus to two programs ahead of return to Texas A&M",
+      "title": "Tampa Jesuit (Fla.) football gunning for another shot at the Final Four",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "'Our fight is real': Steve Sarkisian reaches third conference championship game in four years",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Who will be this year's Aggie Killers? Arch Manning has his pick",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2028 Top 100 LB DJ Alexander recaps Florida, Michigan and Texas A&M visits with Miami up next",
+      "title": "Kaden Henderson’s high school career is over. Next comes the Notre Dame vs. Texas A&M decision",
       "reason": "failed final Texas sports relevance check"
     }
   ]
