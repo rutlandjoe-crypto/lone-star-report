@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T03:25:46.724Z",
+  "checked_at": "2026-12-11T20:51:26.253Z",
   "editorial_firewall": "ACTIVE",
   "working_sources": 23,
   "sources": [
@@ -71,14 +71,14 @@
       "mode": "direct",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 1
+      "firewall_rejected": 0
     },
     {
       "source": "Fort Worth Report",
       "region": "North Texas / DFW",
       "mode": "direct",
       "status": "working",
-      "accepted": 4,
+      "accepted": 2,
       "firewall_rejected": 0
     },
     {
@@ -103,7 +103,7 @@
       "mode": "direct",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 0
+      "firewall_rejected": 1
     },
     {
       "source": "San Antonio Report",
@@ -119,7 +119,7 @@
       "mode": "direct",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 4
+      "firewall_rejected": 3
     },
     {
       "source": "Dave Campbell's Texas Football",
@@ -134,7 +134,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 1,
-      "firewall_rejected": 38
+      "firewall_rejected": 37
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -142,15 +142,15 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 81
+      "firewall_rejected": 92
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
       "region": "West Texas / Lubbock",
       "mode": "discovery",
       "status": "working",
-      "accepted": 4,
-      "firewall_rejected": 84
+      "accepted": 2,
+      "firewall_rejected": 89
     },
     {
       "source": "On3 - TCU Horned Frogs",
@@ -158,7 +158,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 31
+      "firewall_rejected": 36
     },
     {
       "source": "On3 - Baylor Bears",
@@ -173,8 +173,8 @@
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 58
+      "accepted": 4,
+      "firewall_rejected": 87
     },
     {
       "source": "On3 - Houston Cougars",
@@ -202,8 +202,8 @@
       "region": "El Paso / West Texas",
       "mode": "discovery",
       "status": "working",
-      "accepted": 4,
-      "firewall_rejected": 14
+      "accepted": 3,
+      "firewall_rejected": 7
     },
     {
       "source": "Texas Comptroller",
@@ -247,6 +247,11 @@
   "firewall_rejections": [
     {
       "source": "Dallas Cowboys",
+      "title": "Spagnola: Looking back can be little frightening",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "Dallas Cowboys",
       "title": "Eatman: Sadly, this ugly loss was a team effort",
       "reason": "failed final Texas sports relevance check"
     },
@@ -256,18 +261,8 @@
       "reason": "failed final Texas sports relevance check"
     },
     {
-      "source": "Dallas Cowboys",
-      "title": "Spagnola: No other choice but to run the table",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
       "source": "Houston Texans",
       "title": "In Search Of Momentum | VanderBlog",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "KUT News",
-      "title": "Texas hemp businesses hunker down ahead of federal THC ban",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -279,6 +274,11 @@
       "source": "Texas Tech Public Media (KTTZ)",
       "title": "Texans grapple with AI campaign ads, and what they say about candidates",
       "reason": "blocked editorial/opinion phrase"
+    },
+    {
+      "source": "Texas Public Radio",
+      "title": "Baylor’s Institute on Global Human Flourishing publishes a new round of results",
+      "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "San Antonio Report",
@@ -301,9 +301,14 @@
       "reason": "blocked editorial/opinion phrase"
     },
     {
-      "source": "El Paso Matters",
-      "title": "Opinion: Texas cannabis reform should start with the people still serving time",
-      "reason": "blocked editorial/opinion phrase"
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas Team Intel: O-line Shakeup and Injury News as the Team Prepares for Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "What Jake Dickert going to Michigan means for Texas' potential Rose Bowl meeting with Wake Forest",
+      "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
@@ -312,7 +317,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Texas' Rasheem Biles loses Butkus Award to Georgia's Chris Cole",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Week 14 FEI Ratings Update: Texas Has A Top 25 Offense! Well...read on.",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Former Texas LB Ty'Anthony Smith plans to enter the transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Three reasons Texas women's basketball is 10-0 and the No. 3 team in the nation",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -327,12 +347,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Three reasons Texas women's basketball is 10-0 and the No. 3 team in the nation",
+      "title": "Recruiting Humidor: Transfer Portal Prospect, Texas' 2028 OL Targets Trending",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Broyles Award snubs Texas defensive coordinator Will Muschamp from list of finalists",
+      "title": "Inside the Program: Texas’ New OL Changes, Arch’s Injury Status & RB Depth Chart",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "The Texas Longhorns continue to rack up awards under Steve Sarkisian",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Transfer Portal: Latest look at potential Texas portal targets",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -347,22 +377,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas EDGE Colin Simmons wins Bronko Nagurski Trophy as national defensive player of the year",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Transfer Portal: Taking Stock of the Ever-Growing Portal Prospects",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Despite fall in CFP Ranking, Steve Sarkisian sees advantages to playing in first round of College Football Playoff",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Sean Miller Striving For More From His Longhorns",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -372,27 +387,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The Texas Longhorns continue to rack up awards under Steve Sarkisian",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Texas WR Ryan Wingo named Earl Campbell Tyler Rose Award semifinalist",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "How Steve Sarkisian can fix the Texas offense for the playoffs",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "The Only Texas QB Hit 100+ Times in a Season: Arch Manning is getting lit up more than a Christmas tree",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas is the most battle-tested team in the College Football Playoff Era",
+      "title": "Three things Texas did vs. Georgia that will work in the College Football Playoff",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -402,17 +402,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "What Jake Dickert going to Michigan means for Texas' potential Rose Bowl meeting with Wake Forest",
+      "title": "Can't Believe I'm Writing This. It's Time to Call in Consultants",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "Three reasons Texas cannot win the national title, two reasons it can and one prediction",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas' Rasheem Biles loses Butkus Award to Georgia's Chris Cole",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -427,7 +422,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas offense vs Georgia film review: Breaking down a total meltdown",
+      "title": "Sean Miller Striving For More From His Longhorns",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Get to know Lyndon Glidewell: Texas Baseball's newest addition to the pitching staff",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Brian Kelly explains Texas offensive issues: 'This is not just Arch Manning'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -437,7 +442,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Can't Believe I'm Writing This. It's Time to Call in Consultants",
+      "title": "Lizzy Spaight fills in for Bryanna Preston, Texas WBB rolls Arkansas State at home",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -457,17 +462,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Lizzy Spaight fills in for Bryanna Preston, Texas WBB rolls Arkansas State at home",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Seven Longhorns named to All-SEC Teams",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Former Texas LB Ty'Anthony Smith plans to enter the transfer portal",
+      "title": "The Only Texas QB Hit 100+ Times in a Season: Arch Manning is getting lit up more than a Christmas tree",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -478,11 +473,6 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "MORE HONORS: Texas EDGE Colin Simmons nabs 2026 Lombardi Award",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Viral picture of Arch Manning in sling sparks panic ahead of Texas playoff run",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -502,6 +492,26 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Baylor's Jake Spavital emerges as top target for Arkansas offensive coordinator search",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Five GLIAC transfers to know ahead of portal opening",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Michigan coaching search recruiting deep dive: Jake Dickert",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "BREAKING: Wake Forest’s Jake Dickert is Michigan’s next football coach",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "2026 On3 College Football All-America Team",
       "reason": "failed final Texas sports relevance check"
     },
@@ -512,17 +522,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Instant analysis: Michigan fails on both ends in a loss at Rutgers",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Miami OC Shannon Dawson emerging as top target for FAU head coaching search",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Multiple Kentucky assistant coaches receive contract extensions",
+      "title": "2028 Rivals Industry Top Football Recruits",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Women's College Basketball Rankings: AP Poll Top 25 released after Week 5",
+      "title": "Newsstand: Updates from Michigan coaching candidate Jake Dickert's Wake Forest team meeting",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -552,17 +567,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Louisiana's championship week: Kentucky, LSU, Mizzou signees and future stars take the Superdome field",
+      "title": "2026 Industry Football Team Recruiting Rankings",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M WR signee Trey Haddad talks late pursuit from pair of SEC schools, changes to Aggies' coaching staff",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Crestwood HS play-by-play announcer talks Texas A&M RB signee Calvin Wofford: 'He never quits'",
+      "title": "Kendra Potts sees a Top 25 future for Texas Tech volleyball",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -572,7 +582,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Calvin Wofford - Crestwood - Running Back",
+      "title": "Crestwood HS play-by-play announcer talks Texas A&M RB signee Calvin Wofford: 'He never quits'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -582,12 +592,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Evan Willis: Why Arkansas, Miami, Kansas & Kentucky are pursuing the top 10 recruit",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Arkansas running back intends to enter transfer portal",
+      "title": "The Volquest Mailbag: Answering your Tennessee football questions",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -607,7 +612,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Mac Horton returns to Athens, leaves with Bulldogs high on list",
+      "title": "Aggie Yell News, Analysis & Insider Reports",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -617,7 +622,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Purdue Fort Wayne vs East Texas A&M - College Basketball Plays",
+      "title": "The 3-2-1: Michigan coaching search (coffee is for closers), Dickert, contracts, and more",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -627,7 +632,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Ethan McDowell",
+      "title": "The 10 recruits Jake Dickert should call first after arriving at Michigan",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -637,7 +642,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Pittsburgh Sports Now: Pittsburgh Panthers Football & Basketball",
+      "reason": "blocked sports noise"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "OwlScoop: Temple Owls Football & Basketball",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2028 Industry Football Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jayhawk Slant: Kansas Jayhawks Football & Basketball",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -657,27 +677,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Five GLIAC transfers to know ahead of portal opening",
+      "title": "Elite CB signee Monsanna Torbert: 'I feel like I'm a true Michigan man'",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "The Knight Report: Rutgers Scarlet Knights Football & Basketball",
+      "title": "Jake Dickert will coach Wake Forest in College Football Playoff after accepting Michigan job",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Baylor's Jake Spavital emerges as top target for Arkansas offensive coordinator search",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "The 10 recruits Jake Dickert should call first after arriving at Michigan",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kendra Potts sees a Top 25 future for Texas Tech volleyball",
+      "title": "Mac Horton returns to Athens, leaves with Bulldogs high on list",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -687,7 +697,37 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M vs Vanderbilt - College Basketball Plays",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Purdue Fort Wayne vs East Texas A&M - College Basketball Plays",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Sam Spiegelman",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Football Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Wake Forest releases statement after Jake Dickert accepts Michigan job",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Ethan McDowell",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jason Crenshaw - Prattville - Linebacker",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -697,52 +737,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Wyoming Cowboys: Wyoming Cowboys Football & Basketball",
+      "title": "Jake Dickert will coach Wake Forest in College Football Playoff, be introduced at Michigan after season",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Which staff members will follow Jake Dickert from Wake Forest to Michigan?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "South Carolina puts two on All-SEC Freshman Team",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Alabama lands three players on All-SEC Coaches Team, including one first-teamer",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Three Bulldogs earn Coaches' All-SEC selections",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "TheBigSpur: South Carolina Gamecocks Football & Basketball",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Growing confidence and heightened athleticism showing up for Mississippi State",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Marquette - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Bracketology: Kentucky is back in the Field of 76 after 2-0 week",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kenny Darby, Isaiah McMillian named All-SEC Freshman by Coaches",
+      "title": "Podcast: Reacting to Michigan hiring Jake Dickert as its new football coach",
       "reason": "failed final Texas sports relevance check"
     }
   ]
