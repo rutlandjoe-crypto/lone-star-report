@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-13T02:53:26.459Z",
+  "checked_at": "2026-12-13T17:38:30.938Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 21,
+  "working_sources": 22,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -39,15 +39,16 @@
       "source": "ESPN NBA",
       "region": "Statewide",
       "mode": "direct",
-      "status": "failed",
-      "error": "HTTP 202"
+      "status": "working",
+      "accepted": 2,
+      "firewall_rejected": 0
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "HTTP 202"
+      "error": "no straight-news items accepted"
     },
     {
       "source": "Texas HS Football",
@@ -102,8 +103,8 @@
       "region": "San Antonio / South Central Texas",
       "mode": "direct",
       "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 1
+      "accepted": 4,
+      "firewall_rejected": 0
     },
     {
       "source": "San Antonio Report",
@@ -141,15 +142,15 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 89
+      "firewall_rejected": 90
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
       "region": "West Texas / Lubbock",
       "mode": "discovery",
       "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 85
+      "accepted": 2,
+      "firewall_rejected": 98
     },
     {
       "source": "On3 - TCU Horned Frogs",
@@ -164,7 +165,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 2,
-      "firewall_rejected": 91
+      "firewall_rejected": 85
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -172,7 +173,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 94
+      "firewall_rejected": 95
     },
     {
       "source": "On3 - Houston Cougars",
@@ -274,11 +275,6 @@
       "reason": "blocked editorial/opinion phrase"
     },
     {
-      "source": "Texas Public Radio",
-      "title": "Baylor’s Institute on Global Human Flourishing publishes a new round of results",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
       "source": "El Paso Matters",
       "title": "Opinion: retired Texas educators deserve more than promises",
       "reason": "blocked editorial/opinion phrase"
@@ -310,7 +306,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Three reasons Texas women's basketball is 10-0 and the No. 3 team in the nation",
+      "title": "Isaiah Johnson Should Be Good Ahead of No. 16 Miami",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Everything Sean Miller Said Ahead of No. 16 Miami",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas WR Ryan Wingo named Earl Campbell Tyler Rose Award semifinalist",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -320,17 +326,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Isaiah Johnson Should Be Good Ahead of No. 16 Miami",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "The Texas Longhorns continue to rack up awards under Steve Sarkisian",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas' Colin Simmons comes up up short on third major individual award of 2026",
+      "title": "Subscribe to the Texas Longhorns | On3.com",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -345,47 +341,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Three reasons Texas cannot win the national title, two reasons it can and one prediction",
+      "title": "Five Longhorns spots that must step up against Boise State and beyond",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The Only Texas QB Hit 100+ Times in a Season: Arch Manning is getting lit up more than a Christmas tree",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Recruiting Humidor: Transfer Portal Prospect, Texas' 2028 OL Targets Trending",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "How Steve Sarkisian can fix the Texas offense for the playoffs",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas' Jelani McDonald brings Jim Thorpe Award back to Austin",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Stream of Consciousness: DBU Isn't Back, DBU Never Left",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "2026 College Football Awards: Full list of winners revealed",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Inside the Program: Texas’ New OL Changes, Arch’s Injury Status & RB Depth Chart",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas WR Ryan Wingo named Earl Campbell Tyler Rose Award semifinalist",
+      "title": "Texas' Colin Simmons comes up up short on third major individual award of 2026",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -395,12 +356,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "'They're going to be monsters': Texas women's basketball freshmen report",
+      "title": "Stream of Consciousness: DBU Isn't Back, DBU Never Left",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Subscribe to the Texas Longhorns | On3.com",
+      "title": "Recruiting Humidor: Transfer Portal Prospect, Texas' 2028 OL Targets Trending",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -415,17 +376,37 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "The Anatomy of a Comeback: How Texas MBB pulled out a win against all odds versus Miami",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "'They're going to be monsters': Texas women's basketball freshmen report",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Inside the Program: Texas’ New OL Changes, Arch’s Injury Status & RB Depth Chart",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "2026 College Football Awards: Full list of winners revealed",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Texas wins a thriller in overtime, takes down #16 Miami 85-80",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Everything Sean Miller Said Ahead of No. 16 Miami",
+      "title": "Texas' Jelani McDonald brings Jim Thorpe Award back to Austin",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Industry Football Team Recruiting Rankings",
+      "title": "Everything Texas A&M basketball coach Bucky McMillan said ahead of game vs. Florida State",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -435,7 +416,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Portal Priorities: FSU Football's most urgent roster needs on offense",
+      "title": "Miami OT Jackson Cantwell, former No. 1 overall recruit, plans to enter NCAA Transfer Portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -455,17 +436,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Miami OT Jackson Cantwell, former No. 1 overall recruit, plans to enter NCAA Transfer Portal",
+      "title": "Portal Priorities: FSU Football's most urgent roster needs on offense",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Rivals RPM: Miami leads for these eight blue-chip recruits going into the 2028 cycle",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas Football trio named Walter Camp First-Team All-Americans",
+      "title": "Rancik scores career-high 31, but monumental comeback falls short for FSU",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -480,7 +456,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Rutgers Football recruits react to news of Jim Turner leaving",
+      "title": "Rivals RPM: Miami leads for these eight blue-chip recruits going into the 2028 cycle",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -490,62 +466,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Rutgers Football recruits react to news of Jim Turner leaving",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Kendra Potts sees a Top 25 future for Texas Tech volleyball",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "How to watch Rutgers / Seton Hall; Pregame Info and Gameday Central",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "4-star QB Donald Tabron granted first-time state exemption for All-American game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M freshman standout KJ Edwards named to Freshman All-SEC Team",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M punter Tyler White wins 2026 Ray Guy Award",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M basketball survives furious comeback from Florida State, improves to 10-1: 3 takeaways",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "West Texas A&M vs undefined - College Football Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Young FSU backcourt gears up to face high-pressure Texas A&M defense",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Aggie Yell News, Analysis & Insider Reports",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Three reasons Texas cannot win the national title, two reasons it can and one prediction",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Joseph Hastings",
-      "reason": "blocked sports noise"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Jaxson Callaway",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -555,32 +481,47 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Football - Rutgers Football to promote Gino Gradkowski to Offensive Line Coach - Forums",
+      "title": "Texas A&M basketball survives furious comeback from Florida State, improves to 10-1: 3 takeaways",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "SE Louisiana vs Texas A&M - College Basketball Team Stats",
+      "title": "Joseph Hastings",
+      "reason": "blocked sports noise"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M freshman standout KJ Edwards named to Freshman All-SEC Team",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "UCF vs Texas A&M - College Basketball Game Chat",
+      "title": "2026 Industry Football Team Recruiting Rankings",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Boise State vs Texas A&M - College Basketball Team Stats",
+      "title": "Young FSU backcourt gears up to face high-pressure Texas A&M defense",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Calvin Wofford - Crestwood - Running Back",
+      "title": "How to watch Rutgers / Seton Hall; Pregame Info and Gameday Central",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "The Volquest Mailbag: Answering your Tennessee football questions",
+      "title": "Texas Football trio named Walter Camp First-Team All-Americans",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M punter Tyler White wins 2026 Ray Guy Award",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "4-star QB Donald Tabron granted first-time state exemption for All-American game",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -590,87 +531,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "The Volquest Mailbag: Answering your Tennessee football questions",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Rivals Industry Top Football Recruits",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Rutgers Football Offensive Line Coach Hot Board: Names to Replace Jim Turner",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Parker Thune",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "C.E. King At Westlake High School Football",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "The Knight Report News, Analysis & Insider Reports",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Football - Rutgers Football RB Ja'shon Benjamin to enter Transfer Portal - Forums",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rutgers Football to promote Gino Gradkowski to Offensive Line Coach",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "In his own words: New FSU offensive coordinator Slade Nagle's philosophies and guiding principles",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rutgers Football RB Ja'shon Benjamin to enter Transfer Portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "The 10 recruits Jake Dickert should call first after arriving at Michigan",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Football Team Recruiting Rankings",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "The quarterback dominoes out West are starting to fall and we have a new commit prediction in",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Jamie Bradford",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Arkansas plucks offensive coordinator from Big 12 school, per report",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Analysis: How Mike Norvell's recruiting failures led to his downfall at FSU (Part 2)",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rancik scores career-high 31, but monumental comeback falls short for FSU",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Mike Singer",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2028 Industry Football Team Recruiting Rankings",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -680,52 +551,27 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Potential 2027 Rutgers Football Transfer Portal Targets: Linebackers",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Ethan McDowell",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "WAR ROOM: Latest Recruit Scoop and Team News on Rutgers Athletics",
+      "title": "2026 Football Team Recruiting Rankings",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "2028 Football Team Recruiting Rankings",
+      "title": "In his own words: New FSU offensive coordinator Slade Nagle's philosophies and guiding principles",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "2026 Herbie Awards: Full list of winners revealed",
+      "title": "Rutgers Football to promote Gino Gradkowski to Offensive Line Coach",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "USA Basketball: Demarcus Henry, Benji Berrouet headline top 10 overall performers",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Sam Spiegelman",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Steve Wiltfong Expert Predictions",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rutgers Upsets Michigan, Portal News and National Duals Preview",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Safety Football Industry Comparison",
+      "title": "SE Louisiana vs Texas A&M - College Basketball Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -735,12 +581,167 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "UteZone: Utah Utes Football & Basketball",
+      "title": "Florida State's new coach studied under Nick Saban and Kirby Smart so he could be the best Glenn Schumann",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jayhawk Slant: Kansas Jayhawks Football & Basketball",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Ben Parker",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Deven Robertson - Oak Grove - Defensive Line",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2026 Herbie Awards: Full list of winners revealed",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "OwlScoop: Temple Owls Football & Basketball",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Rutgers Football RB Ja'shon Benjamin to enter Transfer Portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jaxson Callaway",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Mike Singer",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "C.E. King At Westlake High School Football",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Rutgers Upsets Michigan, Portal News and National Duals Preview",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Know Your Wildcat: Za'Darius Smith",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Seton Hall crushes Rutgers Basketball's heart with go-ahead three in final second",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Wake Forest releases statement after Jake Dickert accepts Michigan job",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Football Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "South Carolina puts two on All-SEC Freshman Team",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jason Crenshaw - Prattville - Linebacker",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "4-star SG Trey Edwards taking official visit to Creighton",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2026 Industry Basketball Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Analysis: How Mike Norvell's recruiting failures led to his downfall at FSU (Part 2)",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "FSU adds to defensive staff with reported hiring of CBs coach Corey Bell",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "FSU officially announces hires of LBs coach Ernie Sims, DL coach Anwar Stewart (with quotes)",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "The 10 recruits Jake Dickert should call first after arriving at Michigan",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Corey Clark",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Boise State vs Texas A&M - College Basketball Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Porter Moser survives Bedlam, as OU hopes to turn season around",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "How to watch Rutgers Wrestling at the 2026 National Duals Invitational",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "CavsCorner: Virginia Cavaliers Football & Basketball",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "West Texas A&M vs undefined - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Former LSU HC Brian Kelly lands new job at Western Michigan",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Industry Basketball Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Softball Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Football Industry Comparison",
       "reason": "failed final Texas sports relevance check"
     }
   ]
