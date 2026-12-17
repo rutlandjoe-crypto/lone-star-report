@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-17T09:47:52.648Z",
+  "checked_at": "2026-12-17T16:33:28.500Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 24,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -40,14 +40,15 @@
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "HTTP 202"
+      "error": "no straight-news items accepted"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "failed",
-      "error": "HTTP 202"
+      "status": "working",
+      "accepted": 3,
+      "firewall_rejected": 0
     },
     {
       "source": "Texas HS Football",
@@ -134,7 +135,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 46
+      "firewall_rejected": 47
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -149,8 +150,8 @@
       "region": "West Texas / Lubbock",
       "mode": "discovery",
       "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 97
+      "accepted": 4,
+      "firewall_rejected": 95
     },
     {
       "source": "On3 - TCU Horned Frogs",
@@ -158,7 +159,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 89
+      "firewall_rejected": 87
     },
     {
       "source": "On3 - Baylor Bears",
@@ -174,7 +175,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 1,
-      "firewall_rejected": 92
+      "firewall_rejected": 91
     },
     {
       "source": "On3 - Houston Cougars",
@@ -297,17 +298,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Tuesday Night Texas Intel as the Horns Prepare for Playoff Opener",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Explosive Play Matchup: Good vs. Good and Bad vs. Bad in Texas-Boise State",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas safety Jelani McDonald loses unanimous All-America consideration with FWAA snub",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -317,12 +308,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas Football: Portal Season Has Already Begun Behind the Scenes",
+      "title": "Texas safety Jelani McDonald loses unanimous All-America consideration with FWAA snub",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "Texas' Trevor Goosby wins 2026 Capital One Orange Bowl-FWAA Courage Award",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Tuesday Night Texas Intel as the Horns Prepare for Playoff Opener",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas Football: Portal Season Has Already Begun Behind the Scenes",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -347,6 +348,11 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Everything Steve Sarkisian said about Texas starting CFP run in Austin, Boise State and beyond",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "A New Golden Era? Longhorns Are Shining in the NFL",
       "reason": "failed final Texas sports relevance check"
     },
@@ -358,16 +364,6 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "Arch Manning Loses the Sling, Keeps Focus on CFP Amid NFL Questions",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Everything Steve Sarkisian said about Texas starting CFP run in Austin, Boise State and beyond",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Boise State First Look: Three positions and three stats that matter",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -407,17 +403,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The differences between the Notre Dame and Texas offensive lines | Hey Horka!",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "'Good in his space,' Texas DC Will Muschamp sets tone for Longhorn CFP run",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "Inside Scoop: Intel on Horns Targets headed to the Texas HS State Championship this Week",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Early look at several top 2029 prospects out West plus a new commitment prediction",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -452,12 +448,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas state championship week: 5-stars and future college stars take the field at AT&T Stadium",
+      "title": "Texas' Colin Simmons and Rasheem Biles named Unanimous All-Americans",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Early look at several top 2029 prospects out West plus a new commitment prediction",
+      "title": "Texas state championship week: 5-stars and future college stars take the field at AT&T Stadium",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -467,7 +463,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "It's Texas-Boise State CFB Playoff Game Week in Austin + Best Time to Join Inside Texas",
+      "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "How Texas can escape Boise State's trap",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -507,12 +508,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "2027 NBA Draft: Early risers, fallers in college basketball",
+      "title": "Texas Longhorns' 2027 Defensive Roster Blueprint: Considerations, Needs and X-Factors",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "College Basketball Rankings: Coaches Poll Top 25 released after Week 6",
+      "title": "Texas doesn't just have one of the best teams in MBB. It also has one of MBB's best players.",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "2027 NBA Draft: Early risers, fallers in college basketball",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -522,17 +528,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Industry Football Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Texas safety Zelus Hicks plans to enter NCAA transfer portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "OU football recruiting: Witten has Oklahoma trending at the top for another elite TE recruit",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Oklahoma cornerback Courtland Guillory involved in single-car crash; police seeking DUI warrant",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -542,12 +543,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Oklahoma cornerback Courtland Guillory involved in single-car crash; police seeking DUI warrant",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Arkansas QB KJ Jackson plans to enter NCAA transfer portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "FSU parts ways with football GM John Garrett after one year",
+      "title": "Rivals: The Best of Recruiting and High School Sports",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -572,16 +578,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Purdue set to hire co-offensive coordinator/quarterbacks coach from Big Ten school",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2026 SEC Basketball Champion Polymarket odds updated after Week 6",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "QB Malachi Marshall announces intention to enter Transfer Portal",
       "reason": "failed final Texas sports relevance check"
     },
@@ -592,17 +588,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "College Basketball Top 25: New No. 1 headlines major Week 7 shakeup",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "LaNorris Sellers locks in return to South Carolina for 2027",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Big 12 Basketball Champion Polymarket Odds updated after Week 6",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "College Basketball Rankings: AP Poll Top 25 updated after Week 6 upsets with new No. 1",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2026 SEC Basketball Champion Polymarket odds updated after Week 6",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -617,27 +618,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Florida State's Schumann closes in on two more hires: Running backs, nickels and 'stars'",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Big 12 Basketball Champion Polymarket Odds updated after Week 6",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Kentucky still outside the AP Top 25 after the Louisville win",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Does an expanded CFP change Notre Dame's need for a portal QB? | Chat Transcript",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky’s win over Louisville barely moves the NET, but the Team Sheet is improving",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -652,12 +638,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "KJ Jackson makes decision on Arkansas future",
+      "title": "OU mailbag: How many players will Oklahoma add in the transfer portal?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Newsstand: Notre Dame CB Leonard Moore named finalist for CFP Community Champion Award",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "KJ Jackson makes decision on Arkansas future",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -692,6 +683,11 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Joseph Hastings",
+      "reason": "blocked sports noise"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Carter Karels",
       "reason": "failed final Texas sports relevance check"
     },
@@ -703,6 +699,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Whispers from out West: The latest with the top uncommitted 2028 in each state out West",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Louisiana championship intel: LSU, Georgia, TCU, Notre Dame buzz, blue-chippers closing in on commitments",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -722,11 +723,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Joseph Hastings",
-      "reason": "blocked sports noise"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Jaxson Callaway",
       "reason": "failed final Texas sports relevance check"
     },
@@ -738,6 +734,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Ian Boyd",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
       "reason": "failed final Texas sports relevance check"
     },
     {
