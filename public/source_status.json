@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19T07:53:40.156Z",
+  "checked_at": "2026-12-19T14:09:33.959Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 24,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -40,14 +40,15 @@
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "HTTP 202"
+      "error": "no straight-news items accepted"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "failed",
-      "error": "HTTP 202"
+      "status": "working",
+      "accepted": 2,
+      "firewall_rejected": 0
     },
     {
       "source": "Texas HS Football",
@@ -134,7 +135,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 43
+      "firewall_rejected": 42
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -166,7 +167,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 2,
-      "firewall_rejected": 73
+      "firewall_rejected": 57
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -174,7 +175,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 51
+      "firewall_rejected": 49
     },
     {
       "source": "On3 - Houston Cougars",
@@ -297,22 +298,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Explosive Play Matchup: Good vs. Good and Bad vs. Bad in Texas-Boise State",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas: Latest Intel on the Longhorns Ahead of the Boise State Game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "The CFB QB dominoes are falling: What does it mean for Arch Manning?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -322,7 +308,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Inside Texas: Latest Intel on the Longhorns Ahead of the Boise State Game",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Texas lists six on CFB Playoff's Initial Injury Report vs Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "The CFB QB dominoes are falling: What does it mean for Arch Manning?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -332,12 +328,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Explosive Play Matchup: Good vs. Good and Bad vs. Bad in Texas-Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Texas' Trevor Goosby wins 2026 Capital One Orange Bowl-FWAA Courage Award",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Tuesday Night Texas Intel as the Horns Prepare for Playoff Opener",
+      "title": "Deep Dive: How Texas can anticipate Boise State's trap",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -358,11 +359,6 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "Texas Longhorns' 2027 Defensive Roster Blueprint: Considerations, Needs and X-Factors",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Deep Dive: Breaking down Boise State's plan to beat Texas",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -402,6 +398,11 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Texas Football Transfer Portal Intel: The latest news, notes, and dates to know",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Colin Simmons is closing in on 100%. Look out, College Football Playoff.",
       "reason": "failed final Texas sports relevance check"
     },
@@ -412,17 +413,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Added Color to Steve Sarkisian's Candid Statements on NIL and Player Retention",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Inside Texas Community Q&A: Replacing Defensive Playmakers, Arch Manning, More",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Jordan Rodgers won't call Arch Manning a first-round NFL Draft pick: 'The lows are too low'",
+      "title": "PLAYOFF PROMO: Save $90 (75% OFF) on an Inside Texas subscription NOW ONLY",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas state championship week: 5-stars and future college stars take the field at AT&T Stadium",
+      "title": "Jordan Rodgers won't call Arch Manning a first-round NFL Draft pick: 'The lows are too low'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -433,11 +439,6 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "Texas LB Rasheem Biles among finalists for Inaugural CFP Community Champion Award",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "PLAYOFF PROMO: Save $90 (75% OFF) on an Inside Texas subscription NOW ONLY",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -457,6 +458,11 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Inside Texas News, Analysis & Insider Reports",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "2027 NFL Draft: ESPN releases mock 1.0 after end of college regular season",
       "reason": "failed final Texas sports relevance check"
     },
@@ -472,17 +478,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "No changes for Texas on CFB Playoff's Thursday Injury Report vs Boise State",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "No. 2 Texas Longhorns Outlast Relentless Memphis Tigers",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Everything Sean Miller said following No. 2 Texas' victory over Memphis",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -492,12 +488,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Deep Dive: How Texas can anticipate Boise State's trap",
+      "title": "Everything Sean Miller said following No. 2 Texas' victory over Memphis",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Five-star LB Kaden Henderson reveals why he flipped from Texas A&M to Notre Dame",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas 2027 Football Schedule: Dates revealed for the Longhorns' SEC slate",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -517,6 +518,11 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Rivals: The Best of Recruiting and High School Sports",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "USC Football: QB Jayden Maiava will play in Las Vegas Bowl",
       "reason": "failed final Texas sports relevance check"
     },
@@ -532,17 +538,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "South Carolina women's basketball: Joyce Edwards ties a program record as Gamecocks rout Great Danes",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "ESPN updates BPI rankings for every ACC basketball team after Week 6",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Staff Picks: College Football Playoff first round and bowl season begin",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -553,6 +549,16 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "2027 OU football schedule released: Sooners start conference play at LSU",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "South Carolina football signees make all-state team",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Future five-star prospect announces South Carolina women's basketball offer",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -607,11 +613,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas state championship week: 5-stars and future college stars take the field at AT&T Stadium",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Holy Cross vs Texas A&M - College Football",
       "reason": "failed final Texas sports relevance check"
     },
@@ -628,11 +629,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "The latest on Texas A&M's offensive coaching staff and potential additions",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas 2027 Football Schedule: Dates revealed for the Longhorns' SEC slate",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -672,7 +668,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Added Color to Steve Sarkisian's Candid Statements on NIL and Player Retention",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Texas A&M-CC vs SE Louisiana - College Basketball Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "UTRGV vs Texas A&M-CC - College Basketball Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M-CC vs Kansas - College Basketball Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -702,6 +713,16 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M-CC vs Incarnate Word - College Basketball Plays",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M-CC vs Houston - College Basketball Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "New Orleans vs Texas A&M-CC - College Basketball Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
@@ -722,27 +743,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "undefined vs Texas A&M-CC - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Stephen F. Austin - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Abilene Christian vs Texas A&M-CC - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "New Orleans vs Texas A&M-CC - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "undefined vs Texas A&M-CC - College Basketball Team Stats",
+      "title": "Incarnate Word vs Texas A&M-CC - College Basketball Plays",
       "reason": "failed final Texas sports relevance check"
     }
   ]
