@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-20T17:46:23.604Z",
+  "checked_at": "2026-12-20T21:36:35.664Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 25,
+  "working_sources": 22,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -39,17 +39,15 @@
       "source": "ESPN NBA",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "Texas HS Football",
@@ -152,7 +150,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 83
+      "firewall_rejected": 82
     },
     {
       "source": "On3 - TCU Horned Frogs",
@@ -160,7 +158,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 95
+      "firewall_rejected": 96
     },
     {
       "source": "On3 - Baylor Bears",
@@ -168,7 +166,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 84
+      "firewall_rejected": 86
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -176,7 +174,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 88
+      "firewall_rejected": 91
     },
     {
       "source": "On3 - Houston Cougars",
@@ -203,9 +201,8 @@
       "source": "El Paso Inc.",
       "region": "El Paso / West Texas",
       "mode": "discovery",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 6
+      "status": "failed",
+      "error": "no straight-news items accepted"
     },
     {
       "source": "Texas Comptroller",
@@ -284,6 +281,31 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "'Just dig in': Texas QB Arch Manning is college football's ultimate iron man",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Five quick thoughts: Texas run game breaks out in dominant playoff win over Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Grading all areas of Texas football in first-round CFP win over Boise State | Report Card",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "California, not dreamin': Texas pounces on Boise State, beats Broncos to secure Rose Bowl berth",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Derrek Cooper runs wild as Texas cruises past Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Inside Texas first-round CFP score predictions explained: Why the Longhorns will beat Boise State",
       "reason": "failed final Texas sports relevance check"
     },
@@ -299,11 +321,6 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "How to Watch - No. 5 Texas hosts No. 12 Boise State in the CFB Playoff: TV schedule, Start times, and Storylines",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Latest from Texas on Friday's CFB Playoff's Injury Report vs Boise State",
       "reason": "failed final Texas sports relevance check"
     },
@@ -314,27 +331,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Deep Dive: How Texas can anticipate Boise State's trap",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Beating Boise State is Expected. Showing Championship Progress is Essential",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Horns Up, Horns Down, Horns Neutral: Texas Bucks the Broncos 44-18",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "California, not dreamin': Texas pounces on Boise State, beats Broncos to secure Rose Bowl berth",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "What Texas is trying to prove to itself in Las Vegas Players Era Showcase",
+      "title": "PFF grades, snap counts for every player from the Texas offense vs. Boise State",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -344,7 +341,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Steve Sarkisian says Texas' pass protection is improving. Can Texas prove it in the CFP?",
+      "title": "What Texas is trying to prove to itself in Las Vegas Players Era Showcase",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas' defense is built on blue-chip talents and a blue-collar mentality in its efforts to stop the run",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -359,12 +361,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Grading all areas of Texas football in first-round CFP win over Boise State | Report Card",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Five quick thoughts: Texas run game breaks out in dominant playoff win over Boise State",
+      "title": "Horns Up, Horns Down, Horns Neutral: Texas Bucks the Broncos 44-18",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -374,12 +371,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "'Just dig in': Texas QB Arch Manning is college football's iron man",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "'Let's get to Miami': What Steve Sarkisian learned in previous CFPs he's using to Texas' advantage in 2026",
+      "title": "ESPN College GameDay makes picks for CFP first round",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -394,17 +386,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "ESPN College GameDay makes picks for CFP first round",
+      "title": "How to Watch - No. 5 Texas hosts No. 12 Boise State in the CFB Playoff: TV schedule, Start times, and Storylines",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Florida State RB Tre Wisner plans to enter NCAA Transfer Portal",
+      "title": "How the Protect College Sports Act will impact 2027 roster spending: 'Push all your chips in'",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The Protect College Sports Act brings new set of rules to college sports",
+      "title": "PFF grades, snap counts for every player from the Texas defense vs. Boise State",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -419,12 +411,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Derrek Cooper runs wild as Texas cruises past Boise State",
+      "title": "Elite USC commit Trey Wright highlights top performers and history made at Texas state championships",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Everything Sean Miller said following No. 2 Texas' victory over Memphis",
+      "title": "The Protect College Sports Act brings new set of rules to college sports",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -435,6 +427,21 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "What Steve Sarkisian said after Texas' 44-18 CFB Playoff First Round Win over Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "What Texas players said following Horns' 44-18 win over Boise State in the CFB Playoffs",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "One-time transfer, $50M cap, 2028 start date: what GMs actually think of the new law",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "A letter from FSU pass-rusher Rylan Kennedy as he enters portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -455,11 +462,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Starting defensive back leaving Arkansas for transfer portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M CB signee Raylaun Henry discusses call with new position coach Charlton Warren: 'He can teach me a lot'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -664,11 +666,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "East Texas A&M vs Tennessee Tech - College Football",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Texas A&M vs LSU - College Football",
       "reason": "failed final Texas sports relevance check"
     },
@@ -724,17 +721,12 @@
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
-      "title": "The NCAA couldn't stop Thomas Castellanos, but Miami finally did",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Tech Red Raiders",
       "title": "NCAA's emergency motion denied, Thomas Castellanos remains eligible for CFP",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
-      "title": "Thomas Castellanos files TRO request in Lubbock County ahead of College Football Playoff",
+      "title": "The NCAA couldn't stop Thomas Castellanos, but Miami finally did",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -745,6 +737,11 @@
     {
       "source": "On3 - Texas Tech Red Raiders",
       "title": "Judge rules in Thomas Castellanos eligibility lawsuit ahead of College Football Playoff",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Tech Red Raiders",
+      "title": "Where Wake Forest stands in hunt for Jake Dickert's replacement",
       "reason": "failed final Texas sports relevance check"
     }
   ]
