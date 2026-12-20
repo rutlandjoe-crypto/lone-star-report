@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19T22:07:37.024Z",
+  "checked_at": "2026-12-20T00:57:09.751Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 24,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -40,14 +40,15 @@
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "HTTP 202"
+      "error": "no straight-news items accepted"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "failed",
-      "error": "HTTP 202"
+      "status": "working",
+      "accepted": 1,
+      "firewall_rejected": 0
     },
     {
       "source": "Texas HS Football",
@@ -133,7 +134,7 @@
       "region": "Austin / Central Texas",
       "mode": "discovery",
       "status": "working",
-      "accepted": 2,
+      "accepted": 1,
       "firewall_rejected": 36
     },
     {
@@ -142,23 +143,23 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 88
+      "firewall_rejected": 84
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
       "region": "West Texas / Lubbock",
       "mode": "discovery",
       "status": "working",
-      "accepted": 2,
-      "firewall_rejected": 98
+      "accepted": 3,
+      "firewall_rejected": 97
     },
     {
       "source": "On3 - TCU Horned Frogs",
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 97
+      "accepted": 4,
+      "firewall_rejected": 95
     },
     {
       "source": "On3 - Baylor Bears",
@@ -166,7 +167,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 76
+      "firewall_rejected": 89
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -174,7 +175,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 45
+      "firewall_rejected": 52
     },
     {
       "source": "On3 - Houston Cougars",
@@ -203,7 +204,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 1,
-      "firewall_rejected": 8
+      "firewall_rejected": 7
     },
     {
       "source": "Texas Comptroller",
@@ -317,27 +318,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The CFB QB dominoes are falling: What does it mean for Arch Manning?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "WATCH: Everything Steve Sarkisian said before Boise State vs. Texas in CFP",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Texas' Trevor Goosby wins 2026 Capital One Orange Bowl-FWAA Courage Award",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "Deep Dive: How Texas can anticipate Boise State's trap",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Bryanna Preston returns, Texas takes it to Little Rock in final Las Vegas tuneup",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -362,17 +348,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas' Colin Simmons and Rasheem Biles named Unanimous All-Americans",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "'Let's get to Miami': What Steve Sarkisian learned in previous CFPs he's using to Texas' advantage in 2026",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas Football Transfer Portal Intel: The latest news, notes, and dates to know",
+      "title": "Added Color to Steve Sarkisian's Candid Statements on NIL and Player Retention",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -397,17 +378,27 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Texas' Colin Simmons and Rasheem Biles named Unanimous All-Americans",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "California, not dreamin': Texas pounces on Boise State, beats Broncos to secure Rose Bowl berth",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "On3's experts predict winners of the College Football Playoff First Round games",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Added Color to Steve Sarkisian's Candid Statements on NIL and Player Retention",
+      "title": "Texas Football Transfer Portal Intel: The latest news, notes, and dates to know",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas Community Q&A: Replacing Defensive Playmakers, Arch Manning, More",
+      "title": "Grading all areas of Texas football in first-round CFP win over Boise State | Report Card",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -457,6 +448,16 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "No changes for Texas on CFB Playoff's Thursday Injury Report vs Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Derrek Cooper runs wild as Texas cruises past Boise State",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Everything Sean Miller said following No. 2 Texas' victory over Memphis",
       "reason": "failed final Texas sports relevance check"
     },
@@ -492,12 +493,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Florida State RB Tre Wisner plans to enter NCAA Transfer Portal",
+      "title": "Blue-chip safety from Maryland puts South Carolina in top seven",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Arkansas native plans to enter transfer portal",
+      "title": "Florida State RB Tre Wisner plans to enter NCAA Transfer Portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -508,6 +509,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "South Carolina women's basketball: In her junior season, Joyce Edwards is meeting the moment",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2029 Rivals Industry Top Football Recruits",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -542,7 +548,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Whispers from out West: The latest with the top uncommitted 2028 in each state out West",
+      "title": "Arkansas-Pine Bluff vs Texas A&M - College Football",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Washington State vs Texas A&M - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "East Texas A&M vs Texas A&M-CC - College Football",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -562,7 +578,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Western New Mexico vs West Texas A&M - College Football",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Tennessee State vs East Texas A&M - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Western Oregon vs Texas A&M-Kingsville - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "West Florida vs East Texas A&M - College Football Game Chat",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -572,7 +603,32 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Washington State vs Texas A&M - College Football Game Chat",
+      "title": "West Texas A&M vs Texas A&M-Kingsville - College Football",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M vs Colorado - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Tennessee State vs East Texas A&M - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "North American vs East Texas A&M - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "East Texas A&M vs Midwestern State - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Houston Christian vs East Texas A&M - College Football",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -597,12 +653,57 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Western Oregon vs Texas A&M-Kingsville - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M-Kingsville vs Eastern New Mexico - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Arkansas-Pine Bluff vs Texas A&M - College Football Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "West Texas A&M vs undefined - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "undefined vs West Texas A&M - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "undefined vs East Texas A&M - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Texas A&M vs Colorado - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "undefined vs East Texas A&M - College Football Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "undefined vs West Texas A&M - College Football",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "East Texas A&M vs Texas A&M-CC - College Football Game Chat",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "West Texas A&M vs undefined - College Football Game Chat",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -627,12 +728,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Jaxson Callaway",
+      "title": "Half-dozen schools standing out to nation's No. 1 OT Aden Owolabi",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Half-dozen schools standing out to nation's No. 1 OT Aden Owolabi",
+      "title": "Texas vs Texas A&M - College Basketball",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -643,106 +744,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Added Color to Steve Sarkisian's Candid Statements on NIL and Player Retention",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs SE Louisiana - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "UTRGV vs Texas A&M-CC - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Kansas - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Stephen F. Austin - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Incarnate Word vs Texas A&M-CC - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "New Orleans vs Texas A&M-CC - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Howard Payne vs Texas A&M-CC - College Basketball",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Alabama - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Stephen F. Austin - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Incarnate Word - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M-CC vs Houston - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs DePaul - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Ole Miss - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "New Orleans vs Texas A&M-CC - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Stephen F. Austin vs Texas A&M-CC - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Abilene Christian vs Texas A&M-CC - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Alabama - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "East Texas A&M vs Tarleton State - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "undefined vs Texas A&M-CC - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Incarnate Word vs Texas A&M-CC - College Basketball Plays",
       "reason": "failed final Texas sports relevance check"
     }
   ]
