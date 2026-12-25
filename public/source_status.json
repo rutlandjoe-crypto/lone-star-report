@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-25T10:29:55.310Z",
+  "checked_at": "2026-12-25T17:45:04.862Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 22,
+  "working_sources": 21,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -40,15 +40,14 @@
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "no straight-news items accepted"
+      "error": "HTTP 202"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "Texas HS Football",
@@ -133,8 +132,8 @@
       "region": "Austin / Central Texas",
       "mode": "discovery",
       "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 23
+      "accepted": 2,
+      "firewall_rejected": 20
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -142,7 +141,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 81
+      "firewall_rejected": 86
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
@@ -150,15 +149,15 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 86
+      "firewall_rejected": 89
     },
     {
       "source": "On3 - TCU Horned Frogs",
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 4,
-      "firewall_rejected": 34
+      "accepted": 2,
+      "firewall_rejected": 28
     },
     {
       "source": "On3 - Baylor Bears",
@@ -166,7 +165,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 63
+      "firewall_rejected": 57
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -174,7 +173,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 76
+      "firewall_rejected": 64
     },
     {
       "source": "On3 - Houston Cougars",
@@ -306,17 +305,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Will Muschamp is in rare form. It's good news for Texas ahead of the Rose Bowl",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Will Muschamp identifies the two statistics that win in postseason football",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "What actually changed after Texas' loss to Florida?",
+      "title": "Will Muschamp is in rare form. It's good news for Texas ahead of the Rose Bowl",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -326,22 +320,32 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Can Texas win the National Championship with a \"run'n'screen\" offense?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Why Steve Sarkisian is secure in the public perception Texas football's roster management",
+      "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "What actually changed after Texas' loss to Florida?",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "James Foster III, nation's No. 2 safety, dives into Texas' Rose Bowl and Recruitment",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "The Texas Football Breakouts Making Every Longhorn Fan Merry This Christmas",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Why Steve Sarkisian is secure in the public perception Texas football's roster management",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -352,16 +356,6 @@
     {
       "source": "On3 - Texas Longhorns",
       "title": "How Texas coach Steve Sarkisian goes from 'it looks like s***' to something better",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Colin Simmons admits NFL Draft noise is \"a little hard\" to ignore, but remains focused on Rose Bowl and Texas Longhorns",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "James Foster III, nation's No. 2 safety, dives into Texas' Rose Bowl and Recruitment",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -401,17 +395,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "College Basketball: Week 8 Transfer Portal Power Rankings",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "2026 Playoff FEI Ratings Update: Texas & Wake Forest",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas News, Analysis & Insider Reports",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -431,12 +415,27 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Breaking down Butch Jones' contract with West Virginia",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Cotton Bowl practice observations: Notre Dame is healthy as Iowa prep begins",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Georgia trying to avoid another heartbreak",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Tennessee's run to College Football Playoff plagued by injuries from start to finish",
+      "title": "Top 15 Plays of the 2026 Kentucky Football Season",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Prediction: Tennessee trending for a blue-chipper on offense",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -456,11 +455,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "SMU hiring Baylor's Jacori Greer as defensive line coach",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Two schools surge to the top for elite 2028 TE Xevien Brinson, lock in official visits",
       "reason": "failed final Texas sports relevance check"
     },
@@ -476,22 +470,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "ESPN names Top 26 last-second college football endings since 2000",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Miami, Oklahoma are leading the way for elite offensive line recruit",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Prediction: Tennessee trending for a blue-chipper on offense",
+      "title": "Inside 7-footer Jaxon Brooks' recruitment with Indiana and Utah State in pursuit",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "After mulling an early commitment, four-star OL Vincent Shields will take his official visits",
+      "title": "Intel: Georgia, Notre Dame and Tennessee trending for top 2028 targets",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -501,12 +490,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Alabama CB Chuck McDonald III plans to enter NCAA transfer portal",
+      "title": "Kentucky is back in ESPN's Power Rankings amid undefeated December",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky is back in ESPN's Power Rankings amid undefeated December",
+      "title": "SMU hiring Baylor's Jacori Greer as defensive line coach",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -516,17 +505,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "PHOTO GALLERY: UK vs. Sacred Heart",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "An Inside Look: What has Illinois signee Quinton Kitt excited about his future in Champaign",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "PHOTO GALLERY: UK vs. Sacred Heart",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Enjoy these highlights from Kentucky's 91-66 win over Sacred Heart",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "5-star Colton Hiller staying in 2028, talks Duke and Florida, open to other schools",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -541,27 +535,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Notre Dame’s potential CFP breakout stars and what’s next at QB | Chat Transcript",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "5-star Colton Hiller staying in 2028, talks Duke and Florida, open to other schools",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Inside 5-star Mason Collins' recruitment: Duke, South Carolina, UNC, reclass talk and more",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Missouri to promote QBs coach Garrett Riley to offensive coordinator",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Arkansas wide receiver to enter transfer portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -576,12 +550,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Christmas comes early for Georgia, Michael O'Shaughnessy",
+      "title": "Arkansas wide receiver to enter transfer portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky defensive tackle Tavion Gadson declares for 2027 NFL Draft",
+      "title": "Christmas comes early for Georgia, Michael O'Shaughnessy",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -596,7 +570,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky Coaching Payroll: What every coordinator and recruiting assistant will make in 2027",
+      "title": "Kentucky defensive tackle Tavion Gadson declares for 2027 NFL Draft",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -606,27 +580,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Top 10 NCAA Transfer Portal QBs - Dec 24",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "The case for change: Why Texas A&M's shakeup could pay off",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Maybe Kentucky really is a second-half team?",
+      "title": "Class of 2022 athletes are now eligible, but Kentucky cannot currently add 15th roster piece",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Trent Noah is dealing with a 'complicated rehab' process, but 'he's getting close'",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Malachi Moreno admits Kentucky didn't get up for its opponent, literally",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Mark Pope says Kentucky's first half vs. Sacred Heart was 'unforgivable'",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -641,12 +610,17 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Sacred Heart brings the worst defense in college basketball to Rupp Arena today",
+      "title": "Add 'USBWA National Player of the Week' to Malachi Moreno's growing list of accolades",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Add 'USBWA National Player of the Week' to Malachi Moreno's growing list of accolades",
+      "title": "Mark Pope says Kentucky's first half vs. Sacred Heart was 'unforgivable'",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Malachi Moreno nearly went 20-20 in another career performance",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -656,7 +630,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Malachi Moreno nearly went 20-20 in another career performance",
+      "title": "2026 Industry Football Team Recruiting Rankings",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Malachi Moreno admits Kentucky didn't get up for its opponent, literally",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -686,12 +665,27 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Roster Reset: Where West Virginia's roster stands with 12 days until the transfer portal opens",
+      "title": "Big Blue Wish List: The gifts the Cats need the most this Christmas",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Top 10 NCAA Transfer Portal QBs - Dec 24",
+      "title": "Christmas Wish List for West Virginia Football and Men's Basketball",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Seven Rashad glimpses his full potential at Georgia",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Lucky Charms: Notre Dame emerging as a contender for two elite 2028 recruits",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Roster Reset: Where West Virginia's roster stands with 12 days until the transfer portal opens",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -701,22 +695,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Could St. John Bosco be the best high school football team in America even with three losses?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "QB Knox Kiffin loves LSU and Baton Rouge but still wants to chart his own course",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Smart and Sitake dive into mutual admiration",
+      "title": "Could St. John Bosco be the best high school football team in America even with three losses?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Notre Dame football beyond the two-deeps: Irish regain star power for CFP matchup with Iowa",
+      "title": "Four things we learned from Notre Dame's Cotton Bowl media day",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2028 Top Football Recruits",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -732,6 +726,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "West Virginia EDGE Harper Holloman plans to enter transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "NCAA guidance opens door for Lorient, Buchanan to regain eligibility",
       "reason": "failed final Texas sports relevance check"
     },
     {
