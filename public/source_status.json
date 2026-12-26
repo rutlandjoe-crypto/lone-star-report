@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-26T02:59:46.172Z",
+  "checked_at": "2026-12-26T09:57:06.854Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 21,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -40,15 +40,14 @@
       "region": "Statewide",
       "mode": "direct",
       "status": "failed",
-      "error": "no straight-news items accepted"
+      "error": "HTTP 202"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 2,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "Texas HS Football",
@@ -151,15 +150,14 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 82
+      "firewall_rejected": 69
     },
     {
       "source": "On3 - TCU Horned Frogs",
       "region": "North Texas / DFW",
       "mode": "discovery",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 26
+      "status": "failed",
+      "error": "no straight-news items accepted"
     },
     {
       "source": "On3 - Baylor Bears",
@@ -167,7 +165,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 2,
-      "firewall_rejected": 50
+      "firewall_rejected": 37
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -175,7 +173,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 53
+      "firewall_rejected": 38
     },
     {
       "source": "On3 - Houston Cougars",
@@ -307,6 +305,11 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "The hidden weakness Will Muschamp must overcome for Texas to win a championship",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Will Muschamp identifies the two statistics that win in postseason football",
       "reason": "failed final Texas sports relevance check"
     },
@@ -317,22 +320,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Can Texas win the National Championship with a \"run'n'screen\" offense?",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "What actually changed after Texas' loss to Florida?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Parched Portal: Talent Acquisition Tactics Aren't Static",
+      "title": "Everything Texas defensive coordinator Will Muschamp said in Rose Bowl press conference",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -342,7 +335,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Can Texas win the National Championship with a \"run'n'screen\" offense?",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Parched Portal: Talent Acquisition Tactics Aren't Static",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "The Texas Football Breakouts Making Every Longhorn Fan Merry This Christmas",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Two Key Returners, Major Questions and Portal Targets: Inside Texas’ Roster Outlook",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -352,17 +360,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The hidden weakness Will Muschamp must overcome for Texas to win a championship",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "The most impactful hires of the 2026 college football season",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Two Key Returners, Major Questions and Portal Targets: Inside Texas’ Roster Outlook",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -387,12 +385,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Breaking down Butch Jones' contract with West Virginia",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Blue And Gold: Notre Dame Fighting Irish Football & Basketball",
+      "title": "Why the Longhorns Are Well Positioned for What's Next in College Football",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -422,12 +415,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Five future players to watch from Georgia's practice viewing",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Jordan Hall and the science of a pregame speech",
+      "title": "ESPN analytics model predicts final score for South Carolina-ECU",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -437,7 +425,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "ESPN analytics model predicts final score for South Carolina-ECU",
+      "title": "Jordan Hall and the science of a pregame speech",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -457,17 +445,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Glenn Schumann on stopping BYU",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Inside 4-star Jeremiah Evans’ recruitment: Kansas, Georgia, Mississippi State, Virginia Tech & visit plans",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "5-star Colton Hiller staying in 2028, talks Duke and Florida, open to other schools",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -482,17 +460,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Tennessee keeps 2028 LB Jennaris Henry home: ‘It just matches up for me’",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Top 10 NCAA Transfer Portal QBs - Dec 25",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Arkansas wide receiver to enter transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "How Matt Campbell's teams have performed in bowl games",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Tennessee keeps 2028 LB Jennaris Henry home: ‘It just matches up for me’",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -517,32 +500,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "What has clicked for the Kentucky offense? 'Anytime we move the ball... we get whatever look we want.'",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Christmas comes early for Georgia, Michael O'Shaughnessy",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Class of 2022 athletes are now eligible, but Kentucky cannot currently add 15th roster piece",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Mark Pope Shares Christmas Message with BBN",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Add 'USBWA National Player of the Week' to Malachi Moreno's growing list of accolades",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "2026 Industry Football Team Recruiting Rankings",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "KSR's top takeaways from Kentucky's 25-point win over Sacred Heart",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "WATCH: Mark Pope, players recap Kentucky's win over Sacred Heart",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -553,21 +526,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "State of the Room: Where Kentucky's defensive line sits after losing Tavion Gadson",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Seven Rashad glimpses his full potential at Georgia",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Roster Reset: Where West Virginia's roster stands with 12 days until the transfer portal opens",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "QB Knox Kiffin loves LSU and Baton Rouge but still wants to chart his own course",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -587,22 +545,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "2028 Top Football Recruits",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Texas Tech Transfer Portal Tracker: Double digit Red Raiders set to head to portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "West Virginia EDGE Harper Holloman plans to enter transfer portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Omarion Miller Transfer Portal: Arizona State WR",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -642,12 +585,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs LSU - College Football Team Stats",
+      "title": "New Orleans vs Texas A&M-CC - College Football Game Chat",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "New Orleans vs Texas A&M-CC - College Football Game Chat",
+      "title": "Mike Norvell - Texas A&M Aggies - Offensive Coordinator - Coach Profile - On3.Com",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -692,6 +635,11 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "SMU DB Jayvon Thomas returning for 2027 season",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Prairie View A&M vs Texas A&M - College Basketball Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
@@ -702,17 +650,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "New Orleans vs Texas A&M - College Basketball Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Prairie View A&M vs Texas A&M - College Basketball Game Chat",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "UConn Athletic Director David Benedict leaves for same role at Texas A&M",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Missouri vs Texas A&M - College Basketball Team Stats",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Two Key Returners, Major Questions and Portal Targets: Inside Texas’ Roster Outlook",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -727,22 +680,67 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "SMU vs Texas A&M - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "SMU DB Jayvon Thomas returning for 2027 season",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "The Texas Football Breakouts Making Every Longhorn Fan Merry This Christmas",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Two Key Returners, Major Questions and Portal Targets: Inside Texas’ Roster Outlook",
+      "title": "Paul Wadlington",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Florida State vs Texas A&M - College Basketball Plays",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Wednesday Football Recruiting Notebook",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Kentucky's staff has deep connections to some expected portal entrants",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Marcel Reed - NIL Profile",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Kevin Spencer - Texas A&M-Kingsville Javelinas - Co-Defensive Coordinator - Coach Profile - On3.Com",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Julio Cantu - Texas A&M-Kingsville Javelinas - Co-Defensive Coordinator - Coach Profile - On3.Com",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2022 Tennessee Defensive Line Football Industry Comparison",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Toriii Pullen - Texas A&M-Kingsville Javelinas - Defensive Line Coach - Coach Profile - On3.Com",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Mark Gibson - Texas A&M-Kingsville Javelinas - Defensive Line Coach - Coach Profile - On3.Com",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Kapono Roy Asuega - Texas A&M-Kingsville Javelinas - Defensive Line Coach - Coach Profile - On3.Com",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Top-100 prospect Xevien Brinson has connections to Kentucky",
       "reason": "failed final Texas sports relevance check"
     }
   ]
