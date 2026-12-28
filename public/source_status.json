@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-27T23:52:00.818Z",
+  "checked_at": "2026-12-28T03:42:00.356Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 23,
+  "working_sources": 20,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -9,7 +9,7 @@
       "mode": "direct",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 3
+      "firewall_rejected": 2
     },
     {
       "source": "Houston Texans",
@@ -39,17 +39,15 @@
       "source": "ESPN NBA",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "ESPN College Football",
       "region": "Statewide",
       "mode": "direct",
-      "status": "working",
-      "accepted": 1,
-      "firewall_rejected": 0
+      "status": "failed",
+      "error": "HTTP 202"
     },
     {
       "source": "Texas HS Football",
@@ -136,7 +134,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 3,
-      "firewall_rejected": 13
+      "firewall_rejected": 14
     },
     {
       "source": "On3 - Texas A&M Aggies",
@@ -144,7 +142,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 94
+      "firewall_rejected": 90
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
@@ -152,14 +150,14 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 2,
-      "firewall_rejected": 41
+      "firewall_rejected": 40
     },
     {
       "source": "On3 - TCU Horned Frogs",
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "failed",
-      "error": "no straight-news items accepted"
+      "error": "HTTP 429"
     },
     {
       "source": "On3 - Baylor Bears",
@@ -167,15 +165,14 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 2,
-      "firewall_rejected": 37
+      "firewall_rejected": 46
     },
     {
       "source": "On3 - SMU Mustangs",
       "region": "North Texas / DFW",
       "mode": "discovery",
-      "status": "working",
-      "accepted": 2,
-      "firewall_rejected": 20
+      "status": "failed",
+      "error": "HTTP 429"
     },
     {
       "source": "On3 - Houston Cougars",
@@ -234,7 +231,7 @@
       "region": "Statewide",
       "mode": "discovery",
       "status": "failed",
-      "error": "HTTP 429"
+      "error": "no straight-news items accepted"
     },
     {
       "source": "Dave Campbell's Texas Football - High School",
@@ -253,11 +250,6 @@
     {
       "source": "Dallas Cowboys",
       "title": "Spagnola: Rams run over any more 2026 hope",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "Dallas Cowboys",
-      "title": "Eatman: Stop if you've 'third' this story before",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -302,12 +294,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Can Texas finally run the ball or was it just Boise State? What the numbers say",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
       "title": "Missouri hires Texas analyst Mark Stoops as defensive coordinator, per Pete Thamel",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Wake Forest First Look: Is this the best offense Texas has seen all year?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -357,27 +359,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Report: Missouri to hire Mark Stoops as defensive coordinator",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "ESPN analytics model predicts final score for South Carolina-ECU",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "NFL insider reveals some teams prefer Notre Dame QB CJ Carr over presumptive QB1",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2027 Texas Tech Transfer Portal Tracker 2.0: Singleton the latest of 16 Red Raiders set to depart",
+      "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -387,12 +374,32 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "NFL insider reveals some teams prefer Notre Dame QB CJ Carr over presumptive QB1",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2027 Texas Tech Transfer Portal Tracker 2.0: Both Joyner brothers to transfer",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "College Basketball Rankings: Predicting the AP Poll Top 25 after Week 8 results",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "Missouri hires Texas analyst Mark Stoops as defensive coordinator, per Pete Thamel",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "Top 10 NCAA Transfer Portal QBs - Dec 25",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Kentucky Football Transfer Portal Wishlist",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -417,22 +424,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "SMU DB Jayvon Thomas returning for 2027 season",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "South Dakota School of Mines vs Texas A&M-Kingsville - College Basketball Plays",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas Transfer Portal Intel: Sunday Scoop on Two Top Potential Portal Targets",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Steve Sarkisian",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -443,6 +435,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Marcel Reed - NIL Profile",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Alex Atkins becomes fifth assistant to leave Mizzou staff",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -462,7 +459,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Alex Atkins becomes fifth assistant to leave Mizzou staff",
+      "title": "SMU DB Jayvon Thomas returning for 2027 season",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -487,11 +484,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Ranking the most impactful 2026 transfer portal additions",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Sam Spiegelman",
       "reason": "failed final Texas sports relevance check"
     },
@@ -503,6 +495,11 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Justin Rowland",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "It's Rose Bowl week. How concerning is the Pasadena weather forecast for Texas vs. Wake Forest?",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -522,7 +519,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "BBNBA: Booker drops 40; Maxey and Randle call game; Quickley scores season-high",
+      "title": "Transfer Portal Tracker: Which FSU players have declared intentions",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -532,17 +529,22 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Transfer Portal Tracker: Which FSU players have declared intentions",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "2028 Industry Football Team Recruiting Rankings",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
+      "title": "BBNBA: Booker drops 40; Maxey and Randle call game; Quickley scores season-high",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
       "title": "The Tweak: Late-Season Adjustments power Kentucky VB to No. 1 seed",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Sam Greene Eager to Show Versatility in Final Season at Kentucky",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -553,11 +555,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "&Quot;&Gt;On3.Com,Transfer-Porta College Football Transfer Portal Wire",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "UteZone: Utah Utes Football & Basketball",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -597,12 +594,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky Football Transfer Portal Wishlist",
+      "title": "Karl-Anthony Towns signs 4-year, $220M extension with New York Knicks",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Karl-Anthony Towns signs 4-year, $220M extension with New York Knicks",
+      "title": "Wes Mitchell",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -618,11 +615,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Malachi Moreno could join Kentucky's double-double club this season",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Behind Enemy Lines",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -662,11 +654,6 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Julio Cantu",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "Trey Carter",
       "reason": "failed final Texas sports relevance check"
     },
@@ -687,12 +674,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Chris Longo",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Once a Kentucky hooper, Dominique Hawkins is now a talented Kentucky photographer",
+      "title": "Kentucky WBB's undefeated start can be attributed to this impressive stat",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -712,17 +694,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Kapono Roy Asuega",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
       "title": "2025 Football Industry Comparison",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "2022 Football Industry Comparison",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -743,6 +715,31 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "2022 Mississippi Football Industry Comparison",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2022 Arkansas Football Industry Comparison",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2022 Iowa Safety Football Industry Comparison",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "2022 California Linebacker Football Industry Comparison",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "South Carolina women's basketball: SEC Preview - Part 3",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Bracketology: Tennessee dropping in recent NCAA Tournament projections",
       "reason": "failed final Texas sports relevance check"
     }
   ]
