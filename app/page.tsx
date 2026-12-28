@@ -3,6 +3,7 @@ import { texasPoliticsStory } from "./stories/texas-politics-story";
 import fs from "fs";
 import path from "path";
 import EditorialStandard from "@/components/EditorialStandard";
+import { selectActiveWeatherLocation, type WeatherLocation } from "@/lib/texas-weather";
 
 export const dynamic = "force-dynamic";
 
@@ -17,26 +18,6 @@ type Story = {
   sport_desk?: string | null;
   source_type?: string;
   ingestion_mode?: string;
-};
-
-type WeatherLocation = {
-  name: string;
-  region: string;
-  temperature: number;
-  temperature_unit: string;
-  forecast: string;
-  wind_speed: string;
-  wind_direction: string;
-  period: string;
-  start_time: string;
-  end_time: string;
-  fetched_at: string;
-  next_period?: {
-    name: string;
-    temperature: number;
-    temperature_unit: string;
-    forecast: string;
-  } | null;
 };
 
 type WeatherReport = {
@@ -122,14 +103,9 @@ function loadWeather(): WeatherReport {
         !Array.isArray(stored.locations)) return empty;
     return {
       ...stored,
-      locations: stored.locations.filter(location =>
-        Number.isFinite(location.temperature) &&
-        location.temperature_unit === "F" &&
-        Date.parse(location.start_time) <= now &&
-        Date.parse(location.end_time) > now &&
-        now - Date.parse(location.fetched_at) <= 3 * 3600000 &&
-        now - Date.parse(location.fetched_at) >= -300000
-      ),
+      locations: stored.locations
+        .map(location => selectActiveWeatherLocation(location, now))
+        .filter((location): location is WeatherLocation => location !== null),
     };
   } catch { return empty; }
 }
@@ -277,8 +253,8 @@ function TexasWeatherDesk({
             Forecast checked: {new Intl.DateTimeFormat("en-US", {
               month: "short", day: "numeric", year: "numeric",
               hour: "numeric", minute: "2-digit",
-              timeZone: "America/New_York", timeZoneName: "short",
-            }).format(new Date(weather.generated_at)).replace(/\b(?:EST|EDT)\b/, "ET")}
+              timeZone: "America/Chicago", timeZoneName: "short",
+            }).format(new Date(weather.generated_at)).replace(/\b(?:CST|CDT)\b/, "CT")}
           </p>
         ) : null}
       </div>
@@ -315,9 +291,11 @@ function TexasWeatherDesk({
                 {location.forecast}
               </p>
 
-              <p className="mt-3 text-xs leading-5 text-slate-500">
-                Wind: {location.wind_direction} {location.wind_speed}
-              </p>
+              {location.wind_direction && location.wind_speed ? (
+                <p className="mt-3 text-xs leading-5 text-slate-500">
+                  Wind: {location.wind_direction} {location.wind_speed}
+                </p>
+              ) : null}
 
               {location.next_period ? (
                 <div className="mt-4 border-t border-slate-200 pt-3">

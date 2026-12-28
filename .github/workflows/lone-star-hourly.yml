@@ -2,6 +2,13 @@ name: GSR Lone Star Hourly Update
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/lone-star-hourly.yml'
+      - 'scripts/fetch-texas-weather.js'
+      - 'scripts/test-texas-weather.mjs'
+      - 'lib/texas-weather.ts'
   schedule:
     - cron: "17 * * * *"
 
@@ -72,6 +79,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "24"
+
+      - name: Verify forecast rollover and freshness
+        run: node --test scripts/test-texas-weather.mjs
 
       - name: Fetch unexpired NWS forecasts
         run: node scripts/fetch-texas-weather.js

@@ -171,7 +171,9 @@ async function fetchLocation(location) {
           end_time: next.endTime,
           temperature: next.temperature,
           temperature_unit: next.temperatureUnit,
-          forecast: next.shortForecast
+          forecast: next.shortForecast,
+          wind_speed: next.windSpeed,
+          wind_direction: next.windDirection
         }
       : null,
     source: "National Weather Service"
