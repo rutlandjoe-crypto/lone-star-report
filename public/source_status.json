@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-31T18:44:22.642Z",
+  "checked_at": "2027-01-01T00:33:41.351Z",
   "editorial_firewall": "ACTIVE",
-  "working_sources": 21,
+  "working_sources": 22,
   "sources": [
     {
       "source": "Dallas Cowboys",
@@ -77,8 +77,9 @@
       "source": "Fort Worth Report",
       "region": "North Texas / DFW",
       "mode": "direct",
-      "status": "failed",
-      "error": "no straight-news items accepted"
+      "status": "working",
+      "accepted": 2,
+      "firewall_rejected": 1
     },
     {
       "source": "Texas Tech Public Media (KTTZ)",
@@ -140,7 +141,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 85
+      "firewall_rejected": 83
     },
     {
       "source": "On3 - Texas Tech Red Raiders",
@@ -155,8 +156,8 @@
       "region": "North Texas / DFW",
       "mode": "discovery",
       "status": "working",
-      "accepted": 3,
-      "firewall_rejected": 41
+      "accepted": 4,
+      "firewall_rejected": 46
     },
     {
       "source": "On3 - Baylor Bears",
@@ -164,7 +165,7 @@
       "mode": "discovery",
       "status": "working",
       "accepted": 4,
-      "firewall_rejected": 95
+      "firewall_rejected": 94
     },
     {
       "source": "On3 - SMU Mustangs",
@@ -200,7 +201,7 @@
       "region": "El Paso / West Texas",
       "mode": "discovery",
       "status": "working",
-      "accepted": 2,
+      "accepted": 1,
       "firewall_rejected": 1
     },
     {
@@ -275,8 +276,8 @@
     },
     {
       "source": "Fort Worth Report",
-      "title": "Arlington mayor hit with campaign finance, ethics violations",
-      "reason": "blocked editorial/opinion phrase"
+      "title": "Q&#038;A: TCU department chair speaks to expanded study abroad program for future fashion merchandisers",
+      "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "Texas Tech Public Media (KTTZ)",
@@ -315,17 +316,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "Rose Bowl Game still on as scheduled despite 'risk of life threatening flooding'",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Inside Texas Football: Rose Bowl Game Prep, Roster Intel and Transfer Portal Developments",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Rose Bowl weather: 'No chance' Texas vs. Wake Forest gets moved despite heavy rain forecasted in Pasadena",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -335,12 +331,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Six on Texas' Initial Injury Report for CFB Playoff vs Wake Forest",
+      "title": "Inside Texas Football: Rose Bowl Game Prep, Roster Intel and Transfer Portal Developments",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
+      "title": "Six on Texas' Initial Injury Report for CFB Playoff vs Wake Forest",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -350,12 +346,17 @@
     },
     {
       "source": "On3 - Texas Longhorns",
+      "title": "Deep Dive: Previewing Wake Forest vs Texas with All-22 film",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
       "title": "KJ Lacey Update, AJ Milwee’s Influence & Texas Portal Buzz | IT Q&A",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Deep Dive: Previewing Wake Forest vs Texas with All-22 film",
+      "title": "It Starts Up Front: How The Texas Defense Can Shut Down Wake Forest QB Gio Lopez",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -365,27 +366,12 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Rose Bowl: Four things to expect from Texas vs. Wake Forest based on the Boise State game",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas DL Josiah Sharma expected to enter NCAA Transfer Portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Texas’ Offensive Line Woes Meet the Nation’s Worst Pass Protection in Wake Forest",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Texas' Transfer Portal Shopping List: Texas' Five Biggest Needs",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "It Starts Up Front: How The Texas Defense Can Shut Down Wake Forest QB Gio Lopez",
+      "title": "'We're going to get taxed tomorrow. I know that.' Heisman finalist Gio Lopez is the biggest threat standing in the way of Sarkisian's Texas Longhorns",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -400,17 +386,32 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Michael Masunas Granted Sixth Year of Eligibility",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Inside Texas Roundtable: Can you smell the Roses?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Inside Scoop: Top RB Target on Texas, Transfer Portal DL to know",
+      "title": "Texas isn't worried about Rose Bowl rain, but the Longhorns are prepared for it",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "The College Football Playoffs Highlight One Incontrovertible Fact: Evaluation Will Always Matter",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "What's the difference between Arch Manning in 2025 and in 2026? Sarkisian and players give their thoughts",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Wake Forest's high-powered offense is about to face its toughest test in Texas",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "One plus one equals a win: Two Texas starters with injuries ready for Rose Bowl",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -425,17 +426,7 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "The College Football Playoffs Highlight One Incontrovertible Fact: Evaluation Will Always Matter",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
       "title": "Rose Bowl provides weather update, reaffirms plans to kick off on schedule",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas Longhorns",
-      "title": "Texas RB Jett Walker to enter the NCAA Transfer Portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -465,22 +456,27 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Rose Bowl officials: 'no chance' Wake Forest-Texas quarterfinal gets moved despite flood watch",
+      "title": "Five quick thoughts before Texas takes on Wake Forest in the Rose Bowl",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Paul Finebaum: Steve Sarkisian under most pressure in College Football Playoff quarterfinals",
+      "title": "Texas and Wake Forest schedule differences: Could the Deacons handle Texas' historically difficult path?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "What's the difference between Arch Manning in 2025 and in 2026? Sarkisian and players give their thoughts",
+      "title": "Sark says: Five non-weather things Steve Sarkisian said Rose Bowl Eve and why they matter",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Does The ACC Just Stink!?",
+      "title": "Report: Rose Parade at Rose Bowl postponed due to forecasted storms",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Elite 2028 WR Madoxx Davis is starting to separate his contenders from the pack",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -495,12 +491,22 @@
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "Report: Rose Parade at Rose Bowl postponed due to forecasted storms",
+      "title": "Does The ACC Just Stink!?",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas Longhorns",
-      "title": "One plus one equals a win: Two Texas starters with injuries ready for Rose Bowl",
+      "title": "2028 4-star CB Franck Atangana's top 10 is no longer telling the whole story",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "Texas QB Arch Manning addresses future ahead of Rose Bowl",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas Longhorns",
+      "title": "No. 3 Texas Women’s Basketball Pulls Past Georgia In Conference Opener",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -525,12 +531,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas DL Josiah Sharma expected to enter NCAA Transfer Portal",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "North Texas running back Jahiem White plans to enter the NCAA transfer portal",
+      "title": "There were tons of options, but Devon Dampier says he was never close to leaving Utah a year ago",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -540,37 +541,107 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Rose Bowl weather: 'No chance' Texas vs. Wake Forest gets moved despite heavy rain forecasted in Pasadena",
+      "title": "Texas Tech set to hire Arizona's Seth Doege as next offensive coordinator",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "'Lets kick it off': What Texas coach Steve Sarkisian said about Rose Bowl rain",
+      "title": "Oklahoma's defensive evolution leaves Wisconsin OC Jeff Grimes awestruck: \"I don't know how they do it\"",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Tennessee switching from Adidas to Wilson basketballs",
+      "title": "Rose Bowl officials: 'no chance' Wake Forest-Texas quarterfinal gets moved despite flood watch",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Rose Bowl Game still on as scheduled despite 'risk of life threatening flooding'",
+      "title": "Paul Finebaum on Iowa facing Notre Dame in CFP: 'I feel like this is just a mismatch'",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "LSU WR Jackson Harris declares for 2027 NFL Draft",
+      "title": "Trent Mosley signs deal to return to USC for 2027 season",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "NCAA board extends 2027 transfer portal window through February 8",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Oregon QB Dylan Raiola plans to enter NCAA transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "AD J Batt says Kentucky will look to enforce NIL contracts after Kenny Minchey portal news",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "USC EDGE Luke Wafle expected to return to Trojans",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Ohio State targeting Indiana assistant Buddha Williams as new defensive line coach",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Clemson WR Bryant Wesco plans to enter NCAA transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Clemson RB Gideon Davidson plans to enter NCAA transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Illinois center Jake Renfro to return with waiver for eighth season of eligibility in 2027",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "South Carolina quarterback Cutter Woods plans to enter the NCAA transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Oregon safety Xavier Lherisse plans to enter the NCAA Transfer Portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Kentucky QB Kenny Minchey plans to enter NCAA transfer portal",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Jordan Rodgers on Darian Mensah: 'If he wants to be a top-10 pick, come back to school'",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Tennessee DL Xavier Gilliam declares for 2027 NFL Draft",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Under Armour All-America Game 2027: Full roster by position",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Maryland set to hire Notre Dame's Kurt Rawlings as new quarterbacks coach",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Deep Dive: Previewing Wake Forest vs Texas with All-22 film",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Under Armour All-America Game: Top prospects and position battles to watch",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -590,27 +661,12 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Trent Mosley signs deal to return to USC for 2027 season",
+      "title": "Five-star DL Kellan Hall has his mind made up: \"I made the best decision for me\"",
       "reason": "failed final Texas sports relevance check"
     },
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Gamecock uniform report for South Carolina's Birmingham Bowl matchup with ECU",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky's NCAA Tournament resume is holding steady before SEC play",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rose Bowl 'remains scheduled for January 1' despite parade postponement",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kentucky went undefeated in December for the first time since the 31-0 regular season",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -621,6 +677,16 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "KSR’s takeaways from Kentucky’s win over Gardner-Webb to close perfect December",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "Gio Lopez says Wake Forest has not heard from Jake Dickert since Michigan departure",
+      "reason": "failed final Texas sports relevance check"
+    },
+    {
+      "source": "On3 - Texas A&M Aggies",
+      "title": "South Carolina wide receiver Mazeo Bennett Jr. plans to enter the NCAA Transfer Portal",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -660,7 +726,7 @@
     },
     {
       "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Vanderbilt - College Football Team Stats",
+      "title": "Texas A&M vs Ole Miss - College Football Team Stats",
       "reason": "failed final Texas sports relevance check"
     },
     {
@@ -676,71 +742,6 @@
     {
       "source": "On3 - Texas A&M Aggies",
       "title": "Texas A&M coach Bucky McMillan gives injury, discipline update",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "West Texas A&M vs Texas A&M-Kingsville - College Football Team Stats",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Coast-to-coast recruiting intel from a loaded 24K roster",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Biggest predictions and buzz from Under Armour All-America Game Check-In",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas football transfer portal tracker: Who's in, who's out, 2027 roster outlook",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Kennedy Brown Recruiting Profile: 2027 IOL, Kingwood",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Joseph Hastings",
-      "reason": "blocked sports noise"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Jaxson Callaway",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Carter Karels",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Rusty No. 2 Texas Takes Down Eager East Texas A&M in Non-Conference Finale",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Jamarion Morrow - News",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Ian Boyd",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Kansas State - College Basketball Game Chat",
-      "reason": "failed final Texas sports relevance check"
-    },
-    {
-      "source": "On3 - Texas A&M Aggies",
-      "title": "Texas A&M vs Florida - College Basketball Team Stats",
       "reason": "failed final Texas sports relevance check"
     }
   ]
